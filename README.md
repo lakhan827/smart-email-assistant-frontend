@@ -55,7 +55,7 @@ Make sure the backend is running before generating email replies.
 
 ## Related Project
 
-Backend: Spring Boot + Spring AI + Google Gemini.
+Backend: [Smart Email Assistant Backend](https://github.com/lakhan827/smart-email-assistant-backend)
 
 ## Author
 
